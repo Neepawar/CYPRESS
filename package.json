@@ -1,0 +1,32 @@
+{
+  "name": "cypress-assignment",
+  "version": "1.0.0",
+  "description": "Cypress UI + API + E2E Automation Assignment",
+  "main": "cypress.config.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "echo \"No test script defined\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Neepawar/CYPRESS.git"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "ui-testing",
+    "api-testing"
+  ],
+  "author": "Neel Pawar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Neepawar/CYPRESS/issues"
+  },
+  "homepage": "https://github.com/Neepawar/CYPRESS#readme",
+  "devDependencies": {
+    "cypress": "^15.7.1"
+  }
+}
+
